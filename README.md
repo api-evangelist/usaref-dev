@@ -1,4 +1,4 @@
-# usaref-dev
+# USAREF
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,137 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-usaref-dev is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://usaref.dev/
+USAREF provides North American government reference data, offering every value cited to its official source with effective and last‑verified dates. The service delivers free public‑holiday calendars, country catalogs, change logs, and re‑verification windows via a simple JSON API. While no API key is required for basic endpoints, paid plans enable higher‑volume access and additional features. USAREF aims to ensure data accuracy and transparency for developers and analysts accessing governmental datasets.
+
+**Areas:** government · reference data · north america · api
+
+## USAREF on APIs.io
+
+Everything profiled for USAREF is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/usaref-dev/](https://apis.io/providers/usaref-dev/)** — or go straight to one of the APIs or properties below.
+
+### APIs (9)
+
+- [USAREF Alerts API](https://apis.io/apis/usaref-dev/usaref-dev-alerts-api/) — Retention. HMAC-signed webhooks, the free /v1/changes feed (past moves and freshness), and the free /v1/calendar feed (derived reverify window;…
+- [USAREF Answers API](https://apis.io/apis/usaref-dev/usaref-dev-answers-api/) — Computed answers over the reference data - VAT breakdowns, wage checks, working days, income tax, statutory interest (Actual/365 simple on the cited…
+- [USAREF Certified API](https://apis.io/apis/usaref-dev/usaref-dev-certified-api/) — Series certified extracts: one value together with its citation, the fingerprint of the archived source document, and how it was verified, at GET…
+- [USAREF Discovery API](https://apis.io/apis/usaref-dev/usaref-dev-discovery-api/) — Machine-readable descriptions of what is served and what it costs.
+- [USAREF Free API](https://apis.io/apis/usaref-dev/usaref-dev-free-api/) — No payment and no key. Public holidays for every country, the catalog, the change/freshness feed, the re-verification calendar (GET /v1/calendar), the…
+- [USAREF Jobs API](https://apis.io/apis/usaref-dev/usaref-dev-jobs-api/) — The Jobs API from USAREF — 9 operation(s) for jobs.
+- [USAREF Keys API](https://apis.io/apis/usaref-dev/usaref-dev-keys-api/) — The Keys API from USAREF — 4 operation(s) for keys.
+- [USAREF Reference data API](https://apis.io/apis/usaref-dev/usaref-dev-reference-data-api/) — Current and historical values of a government reference series, each cited to the official instrument that set it.
+- [USAREF x402 sellers API](https://apis.io/apis/usaref-dev/usaref-dev-x402-sellers-api/) — Endpoints aimed at other x402 sellers, notably cross-border VAT determination for digital sales.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [USAREF Agentic Access](https://apis.io/agentic-access/usaref-dev/usaref-dev-agentic-access/)
+
+#### JSON Schema (5)
+
+The data models the API reads and writes.
+
+- [AnswerReceipt](https://apis.io/schemas/usaref-dev/usaref-dev-answer-receipt/)
+- [CertifiedExtract](https://apis.io/schemas/usaref-dev/usaref-dev-certified-extract/)
+- [SeriesValue](https://apis.io/schemas/usaref-dev/usaref-dev-series-value/)
+- [SettlementDateAnswer](https://apis.io/schemas/usaref-dev/usaref-dev-settlement-date-answer/)
+- [StatutoryInterestAnswer](https://apis.io/schemas/usaref-dev/usaref-dev-statutory-interest-answer/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Usaref Dev Context](https://apis.io/jsonld/usaref-dev/usaref-dev-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [USAREF API Rules](https://apis.io/rules/usaref-dev/usaref-dev-rules/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [USAREF Authentication](https://apis.io/security/usaref-dev/usaref-dev-authentication/)
+- [USAREF Domain Security](https://apis.io/security/usaref-dev/usaref-dev-domain-security/)
+- [USAREF Vulnerability Disclosure](https://apis.io/security/usaref-dev/usaref-dev-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [USAREF Plans Pricing](https://apis.io/plans/usaref-dev/usaref-dev-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://usaref.dev/)
+- [Documentation](https://usaref.dev/docs)
+- [API reference](https://usaref.dev/openapi.json)
+- [Pricing](https://usaref.dev/pricing)
+- [Security](https://usaref.dev/.well-known/security.txt)
+- [Terms of service](https://usaref.dev/terms)
+- [Privacy policy](https://usaref.dev/privacy)
+- [Status](https://usaref.dev/status)
+
+## API Evangelist rating
+
+**Kin Score 55.5** — strong · rubric 0.27.0 · scored 2026-11-27
+
+| Facet | Score |
+|---|---|
+| Discoverability | 57.1 |
+| Contract quality | 61.1 |
+| Contract governance | 79.1 |
+| Operational transparency | 26.3 |
+| Developer ergonomics | 35.0 |
+| Access clarity | 60.0 |
+
+**Agent readiness 30.3** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | — |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | unknown |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | flavored (partial credit) |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+
+**Regulatory alignment 30.4** — Government & Public Sector
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/usaref-dev/](https://apis.io/providers/usaref-dev/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for USAREF: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/usaref-dev/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
